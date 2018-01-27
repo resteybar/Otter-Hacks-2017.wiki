@@ -1,3 +1,4 @@
 Welcome to the Otter-Hacks-2017 wiki!
 
 ![](https://github.com/resteybar/Otter-Hacks-2017/blob/master/startScreen.gif)
+![](https://github.com/resteybar/Otter-Hacks-2017/blob/master/space_invaders_background.gif)
